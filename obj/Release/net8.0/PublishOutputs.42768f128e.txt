@@ -1,0 +1,7 @@
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\sbdemo0604.exe
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\appsettings.Development.json
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\appsettings.json
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\sbdemo0604.dll
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\sbdemo0604.deps.json
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\sbdemo0604.runtimeconfig.json
+C:\Users\bruck\OneDrive\Documents\az 204\work\sbdemo0604\bin\Release\net8.0\publish\sbdemo0604.pdb
